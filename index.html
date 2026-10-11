@@ -13,14 +13,14 @@
   <meta property="og:image" content="https://qm-ipalab.github.io/RIGID/static/images/figure-1-motivation.webp">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://qm-ipalab.github.io/RIGID/">
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans" rel="stylesheet">
   <link rel="stylesheet" href="static/css/index.css">
 </head>
 <body>
 <a class="skip-link" href="#motivation">Skip to content</a>
 <header class="hero">
   <div class="container">
-    <p class="project-name">RIGID</p>
-    <h1>Relational Spatial Alignment for Vision-Language-Action Models</h1>
+    <h1>RIGID: Relational Spatial Alignment for Vision-Language-Action Models</h1>
     <div class="authors">
       <span><a href="https://noone65536.github.io/">Chaoran Zhu</a><sup>1</sup></span>
       <span><a href="https://hengyiwang.github.io/">Hengyi Wang</a><sup>2</sup></span>
@@ -47,9 +47,7 @@
 <section id="motivation" aria-labelledby="motivation-title">
   <div class="container">
     <h2 id="motivation-title">Motivation</h2>
-    <p class="intro">Can we teach a VLA model spatial knowledge while preserving its representation capacity?<br>
-      Direct feature alignment can collapse the VLA feature space.<br>
-      <strong>RIGID aligns spatial relationships to transfer spatial knowledge while preserving expressivity.</strong></p>
+    <p class="intro">Direct feature alignment can collapse the VLA feature space. RIGID aligns single-view and cross-view attention maps with a frozen 3D teacher to transfer spatial knowledge while preserving the VLA's representation capacity.</p>
     <figure>
       <a href="static/images/figure-1-motivation.webp" aria-label="Open Figure 1 at full resolution"><img src="static/images/figure-1-motivation.webp" width="1600" height="656" fetchpriority="high" alt="Figure 1: point-wise alignment versus relational alignment, with stable and effective rank comparisons showing rank loss after direct alignment and rank preservation with RIGID."></a>
       <figcaption><strong>Figure 1.</strong> Aligning pairwise relationships leaves the VLA free to retain its own feature basis. In the reported analysis, RIGID preserves stable and effective rank, while direct alignment reduces both.</figcaption>
