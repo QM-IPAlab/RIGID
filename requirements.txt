@@ -1,0 +1,39 @@
+# Python 3.10. Install CUDA PyTorch first (see README).
+torch==2.6.0
+torchvision==0.21.0
+transformers @ git+https://github.com/moojink/transformers-openvla-oft.git@bc339d9ad707454c0c115970db43c260067c61ab
+dlimp @ git+https://github.com/kvablack/dlimp.git@5edaa4691567873d495633f2708982b42edf1972
+accelerate==1.12.0
+diffusers==0.33.0
+draccus==0.8.0
+einops==0.4.1
+huggingface-hub==0.36.0
+peft==0.11.1
+sentencepiece==0.1.99
+timm==0.9.10
+tokenizers==0.19.1
+wandb==0.23.1
+jsonlines
+json-numpy==2.1.1
+rich
+matplotlib
+numpy==1.24.4
+scipy==1.13.1
+protobuf==4.21.12
+tensorflow==2.15.0
+tensorflow-datasets==4.9.3
+tensorflow-graphics==2020.5.20
+tensorflow-metadata==1.17.2
+setuptools==80.9.0
+# LIBERO and LIBERO-Plus simulation
+robosuite==1.4.0
+mujoco==3.3.0
+bddl==1.0.1
+gym==0.25.2
+opencv-python==4.6.0.66
+numba==0.63.1
+scikit-image==0.21.0
+Wand==0.7.2
+easydict
+cloudpickle
+imageio[ffmpeg]
